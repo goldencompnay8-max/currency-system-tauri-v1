@@ -1,0 +1,43 @@
+.reports__bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.reports__title {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+.reports__hint {
+  margin: 0 0 1rem;
+  font-size: 0.85rem;
+  color: #9aa0a6;
+}
+
+.reports__table-wrap {
+  overflow: auto;
+  border: 1px solid #3c4043;
+  border-radius: 8px;
+}
+
+.reports__table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+}
+
+.reports__table th,
+.reports__table td {
+  padding: 0.5rem 0.65rem;
+  border-bottom: 1px solid #3c4043;
+  text-align: left;
+}
+
+.reports__table th {
+  background: #252a33;
+  color: #bdc1c6;
+  font-weight: 500;
+}

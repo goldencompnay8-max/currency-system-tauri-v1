@@ -1,0 +1,23 @@
+.admin-access-tab .mgmt-tab__title {
+  margin: 0 0 0.35rem;
+  font-size: 1.05rem;
+}
+
+.admin-access-tab .mgmt-tab__text {
+  margin: 0 0 0.75rem;
+  font-size: 0.85rem;
+  color: #9aa0a6;
+}
+
+.admin-access-tab .mgmt-tab__body--readonly {
+  opacity: 0.75;
+}
+
+.admin-access-tab .mgmt-tab__placeholder {
+  margin: 0;
+  padding: 1.5rem;
+  border: 1px dashed #3c4043;
+  border-radius: 8px;
+  color: #9aa0a6;
+  text-align: center;
+}

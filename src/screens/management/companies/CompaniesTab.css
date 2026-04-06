@@ -1,0 +1,84 @@
+.companies-tab .mgmt-tab__title {
+  margin: 0 0 0.35rem;
+  font-size: 1.05rem;
+}
+
+.companies-tab .mgmt-tab__text {
+  margin: 0 0 0.75rem;
+  font-size: 0.85rem;
+  color: #9aa0a6;
+}
+
+.companies-tab__form {
+  margin-bottom: 1rem;
+  padding: 1rem;
+  border: 1px solid #3c4043;
+  border-radius: 8px;
+  background: #252a33;
+}
+
+.companies-tab__form-title {
+  margin: 0 0 0.5rem;
+  font-size: 0.95rem;
+}
+
+.companies-tab__fields {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: flex-end;
+}
+
+.companies-tab__fields label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-size: 0.8rem;
+  color: #9aa0a6;
+}
+
+.companies-tab__fields input {
+  padding: 0.45rem 0.5rem;
+  border-radius: 6px;
+  border: 1px solid #3c4043;
+  background: #1a1d23;
+  color: #e8eaed;
+  font-family: inherit;
+  min-width: 12rem;
+}
+
+.companies-tab__error {
+  color: #f28b82;
+  font-size: 0.85rem;
+  margin: 0 0 0.5rem;
+}
+
+.companies-tab__table-wrap {
+  overflow: auto;
+  border: 1px solid #3c4043;
+  border-radius: 8px;
+}
+
+.companies-tab__table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+}
+
+.companies-tab__table th,
+.companies-tab__table td {
+  padding: 0.5rem 0.65rem;
+  border-bottom: 1px solid #3c4043;
+  text-align: left;
+}
+
+.companies-tab__table th {
+  background: #252a33;
+  color: #bdc1c6;
+}
+
+.companies-tab__ro {
+  margin: 0.5rem 0 0;
+  font-size: 0.85rem;
+  color: #fdd663;
+}

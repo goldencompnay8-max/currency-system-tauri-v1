@@ -1,0 +1,128 @@
+.shifts-tab__muted {
+  margin: 0.25rem 0;
+  font-size: 0.85rem;
+  color: #9aa0a6;
+}
+
+.shifts-tab__error {
+  margin: 0.25rem 0;
+  font-size: 0.85rem;
+  color: #f28b82;
+}
+
+.shifts-tab__ok {
+  margin: 0.25rem 0;
+  font-size: 0.85rem;
+  color: #81c995;
+}
+
+.shifts-tab__ro {
+  margin: 0.5rem 0 0;
+  font-size: 0.85rem;
+  color: #fdd663;
+}
+
+.shifts-tab__form {
+  margin-bottom: 1.25rem;
+  padding: 1rem;
+  border: 1px solid #3c4043;
+  border-radius: 8px;
+  background: #252a33;
+}
+
+.shifts-tab__form-title {
+  margin: 0 0 0.5rem;
+  font-size: 0.95rem;
+}
+
+.shifts-tab__row {
+  margin-bottom: 0.75rem;
+}
+
+.shifts-tab__row label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-size: 0.8rem;
+  color: #9aa0a6;
+}
+
+.shifts-tab__row select,
+.shifts-tab__grid input {
+  padding: 0.45rem 0.5rem;
+  border-radius: 6px;
+  border: 1px solid #3c4043;
+  background: #1a1d23;
+  color: #e8eaed;
+  font-family: inherit;
+  min-width: 12rem;
+}
+
+.shifts-tab__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr));
+  gap: 0.5rem 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.shifts-tab__grid label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-size: 0.75rem;
+  color: #9aa0a6;
+}
+
+.shifts-tab__open-list {
+  padding: 1rem;
+  border: 1px solid #3c4043;
+  border-radius: 8px;
+}
+
+.shifts-tab__ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.shifts-tab__li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #3c4043;
+}
+
+.shifts-tab__li:last-child {
+  border-bottom: none;
+}
+
+.shifts-tab__li--handover {
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.shifts-tab__li-main {
+  width: 100%;
+}
+
+.shifts-tab__handover-label {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.8rem;
+  color: #9aa0a6;
+}
+
+.shifts-tab__handover-label select {
+  padding: 0.35rem 0.5rem;
+  border-radius: 6px;
+  border: 1px solid #3c4043;
+  background: #1a1d23;
+  color: #e8eaed;
+  font-family: inherit;
+  min-width: 10rem;
+}

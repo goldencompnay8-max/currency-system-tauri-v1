@@ -1,0 +1,2 @@
+-- Optional seed data (runs after migrations on `supabase db reset`)
+-- insert into public.company (name) values ('Demo Co.');

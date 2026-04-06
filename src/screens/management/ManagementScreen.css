@@ -1,0 +1,47 @@
+.management__lead {
+  margin: 0 0 1rem;
+  font-size: 0.9rem;
+  color: #9aa0a6;
+  max-width: 42rem;
+}
+
+.management__lead code {
+  font-size: 0.85rem;
+  color: #fdd663;
+}
+
+.management__empty {
+  color: #9aa0a6;
+}
+
+.management__tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  margin-bottom: 1rem;
+}
+
+.management__tab {
+  padding: 0.45rem 0.85rem;
+  border-radius: 8px;
+  border: 1px solid #3c4043;
+  background: #1f2329;
+  color: #9aa0a6;
+  font-size: 0.85rem;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.management__tab:hover {
+  color: #e8eaed;
+}
+
+.management__tab--active {
+  color: #e8eaed;
+  background: #2d3139;
+  border-color: #5f6368;
+}
+
+.management__panel {
+  min-height: 12rem;
+}

@@ -1,0 +1,154 @@
+.currencies-tab .mgmt-tab__title {
+  margin: 0 0 0.35rem;
+  font-size: 1.05rem;
+}
+
+.currencies-tab .mgmt-tab__text {
+  margin: 0 0 0.75rem;
+  font-size: 0.85rem;
+  color: #9aa0a6;
+  max-width: 44rem;
+}
+
+.currencies-tab__warn {
+  margin: 0 0 0.75rem;
+  font-size: 0.85rem;
+  color: #fdd663;
+}
+
+.currencies-tab__company-pick {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  margin-bottom: 0.75rem;
+  font-size: 0.85rem;
+  color: #9aa0a6;
+  max-width: 20rem;
+}
+
+.currencies-tab__company-pick select {
+  padding: 0.45rem 0.5rem;
+  border-radius: 6px;
+  border: 1px solid #3c4043;
+  background: #1a1d23;
+  color: #e8eaed;
+  font-family: inherit;
+}
+
+.currencies-tab__company-fixed {
+  margin: 0 0 0.75rem;
+  font-size: 0.9rem;
+  color: #bdc1c6;
+}
+
+.currencies-tab__form {
+  margin-bottom: 1rem;
+  padding: 1rem;
+  border: 1px solid #3c4043;
+  border-radius: 8px;
+  background: #252a33;
+}
+
+.currencies-tab__form-title {
+  margin: 0 0 0.5rem;
+  font-size: 0.95rem;
+}
+
+.currencies-tab__check {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.65rem;
+  font-size: 0.9rem;
+  color: #e8eaed;
+  cursor: pointer;
+}
+
+.currencies-tab__check input {
+  width: 1rem;
+  height: 1rem;
+  accent-color: #1a73e8;
+}
+
+.currencies-tab__fields {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  align-items: flex-end;
+}
+
+.currencies-tab__fields label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  font-size: 0.75rem;
+  color: #9aa0a6;
+}
+
+.currencies-tab__fields input {
+  padding: 0.4rem 0.45rem;
+  border-radius: 6px;
+  border: 1px solid #3c4043;
+  background: #1a1d23;
+  color: #e8eaed;
+  font-family: inherit;
+  width: 7rem;
+}
+
+.currencies-tab__error {
+  color: #f28b82;
+  font-size: 0.85rem;
+  margin: 0 0 0.5rem;
+}
+
+.currencies-tab__success {
+  color: #81c995;
+  font-size: 0.85rem;
+  margin: 0 0 0.5rem;
+}
+
+.currencies-tab__table-wrap {
+  overflow: auto;
+  border: 1px solid #3c4043;
+  border-radius: 8px;
+}
+
+.currencies-tab__table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+}
+
+.currencies-tab__table th,
+.currencies-tab__table td {
+  padding: 0.45rem 0.55rem;
+  border-bottom: 1px solid #3c4043;
+  text-align: left;
+}
+
+.currencies-tab__table th {
+  background: #252a33;
+  color: #bdc1c6;
+  font-weight: 500;
+}
+
+.currencies-tab__del {
+  padding: 0.25rem 0.5rem;
+  font-size: 0.8rem;
+  border-radius: 6px;
+  border: 1px solid #5f6368;
+  background: transparent;
+  color: #f28b82;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.currencies-tab__del:hover {
+  background: #3c2020;
+}
+
+.currencies-tab__ro {
+  margin: 0.75rem 0 0;
+  font-size: 0.85rem;
+  color: #fdd663;
+}

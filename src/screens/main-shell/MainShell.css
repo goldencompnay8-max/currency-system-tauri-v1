@@ -1,0 +1,123 @@
+.main-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #1a1d23;
+}
+
+.main-shell__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 1.25rem;
+  border-bottom: 1px solid #3c4043;
+  background: #252a33;
+}
+
+.main-shell__brand {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.main-shell__product {
+  font-weight: 600;
+  font-size: 1.05rem;
+}
+
+.main-shell__user {
+  font-size: 0.8rem;
+  color: #9aa0a6;
+  text-transform: capitalize;
+}
+
+.main-shell__db {
+  display: block;
+  margin-top: 0.2rem;
+  font-size: 0.72rem;
+  color: #5f6368;
+  font-family: ui-monospace, monospace;
+}
+
+.main-shell__banner {
+  margin: 0;
+  padding: 0.6rem 1rem;
+  background: #3c2f1f;
+  border-bottom: 1px solid #f9ab00;
+  color: #fdd663;
+  font-size: 0.85rem;
+}
+
+.main-shell__banner code {
+  font-size: 0.8rem;
+  color: #fde293;
+}
+
+.main-shell__logout {
+  padding: 0.4rem 0.85rem;
+  border-radius: 8px;
+  border: 1px solid #3c4043;
+  background: transparent;
+  color: #e8eaed;
+  font-size: 0.875rem;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.main-shell__logout:hover {
+  background: #3a3f48;
+}
+
+.main-shell__tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  padding: 0.5rem 1rem 0;
+  border-bottom: 1px solid #3c4043;
+  background: #1f2329;
+}
+
+.main-shell__tab {
+  padding: 0.55rem 1rem;
+  border: none;
+  border-radius: 8px 8px 0 0;
+  background: transparent;
+  color: #9aa0a6;
+  font-size: 0.875rem;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.main-shell__tab:hover {
+  color: #e8eaed;
+  background: #2d3139;
+}
+
+.main-shell__tab--active {
+  color: #e8eaed;
+  background: #2d3139;
+  font-weight: 500;
+}
+
+.main-shell__body {
+  flex: 1;
+  padding: 1.25rem;
+  overflow: auto;
+}
+
+.main-shell__empty {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  padding: 2rem;
+  text-align: center;
+  color: #9aa0a6;
+}
+
+.main-shell__empty code {
+  font-size: 0.85rem;
+  color: #fdd663;
+}

@@ -1,0 +1,1 @@
+-- No-op: keeps local migration history aligned with remote (duplicate name from CLI init).
